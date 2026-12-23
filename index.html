@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>لوحة مؤشرات موقف الطلبات - جنوب سيناء</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><h1>لوحة مؤشرات موقف طلبات المتقدمين بمدن محافظة جنوب سيناء</h1></header>
+<div class="bar">
+<label>المدينة <select id="city"></select></label>
+<label>المؤشر على الخريطة والترتيب <select id="met"></select></label>
+<label>نسبة فحص الملفات <select id="band"><option value="all">الكل</option><option value="low">أقل من 90%</option><option value="high">90% فأكثر</option></select></label>
+<input id="url" placeholder="أو الصق رابط MapServer" dir="ltr">
+<button id="reset">إلغاء الفلاتر</button>
+<label>الثيم <select id="theme"><option value="">أزرق إيزري</option><option value="dark">داكن</option><option value="sinai">سيناء</option></select></label>
+<button id="full">ملء الشاشة</button>
+</div>
+<div class="wrap">
+<div class="side">
+<div class="kpis" id="kpis"></div>
+<div class="grid">
+<div class="p c5"><h2>ترتيب المدن حسب المؤشر</h2><div id="rank"></div></div>
+<div class="p c6"><h2>مصير طلبات المتقدمين</h2><div class="donut" id="d"></div><div class="lg" id="dl"></div></div>
+<div class="p c6"><h2>مراحل الطلبات الموافق عليها</h2><div id="stg"></div></div>
+</div>
+</div>
+<div class="p mapcol"><h2>الموقع الجغرافى</h2><div id="map"><svg id="svg"></svg><div id="tools"><button id="zi" title="تكبير">+</button><button id="zo" title="تصغير">−</button><button id="hm" title="العرض الكامل">⌂</button></div><select id="base" title="خلفية الخريطة"></select><div id="info"></div><div id="tip"></div><div id="att">Tiles © Esri</div></div><div id="lgd"></div></div>
+</div>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
