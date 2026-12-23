@@ -35,3 +35,8 @@ select,button,input,#info,#lgd{background:var(--card);color:var(--tx);border-col
 .side .kpis,.side .grid{padding:0;margin-bottom:8px}.side .grid>*{grid-column:span 12}.side .kpis{grid-template-columns:repeat(auto-fit,minmax(130px,1fr))}.k b{font-size:27px}
 .mapcol{position:sticky;top:8px}#map{height:calc(100vh - 200px);min-height:460px}
 @media(max-width:900px){.wrap{grid-template-columns:minmax(0,1fr)}.mapcol{position:static}}
+
+.wrap{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}
+.side .grid>*{grid-column:span 4}.side .r{grid-template-columns:88px 1fr 40px;font-size:13px}
+@media(max-width:1100px){.wrap{grid-template-columns:minmax(0,1fr)}.mapcol{position:static}}
+@media(max-width:700px){.side .grid>*{grid-column:span 12}}
